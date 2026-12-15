@@ -65,6 +65,10 @@
   name: Scrapling
   site: https://github.com/D4Vinci/Scrapling
   kind: Open-source scraping library
+- id: searchapi
+  name: SearchApi
+  site: https://www.searchapi.io
+  kind: Search engine results & scraping API
 - id: steel
   name: Steel
   site: https://steel.dev
