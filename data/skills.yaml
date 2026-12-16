@@ -384,6 +384,20 @@
   install: npm install -g scrapeless-scraping-browser
   added: 2026-11-26
 
+- id: everyinfra-agent-plugins
+  name: everyinfra
+  vendor: everyinfra
+  type: official-vendor
+  category: scraping-apis
+  repo: everyinfra/everyinfra-agent-plugins
+  url: https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra
+  catalog: true
+  description: Access 871 structured public data APIs across 121 platforms, 17 web search tools, and 52 CAPTCHA types through one hosted MCP server and plugin.
+  paid_api: true
+  capabilities: [anti-bot, structured-extraction, search]
+  install: claude plugin install everyinfra@everyinfra
+  added: 2026-12-16
+
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
 # --------------------------------------------------------------------------
