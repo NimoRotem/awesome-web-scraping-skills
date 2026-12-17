@@ -25,6 +25,10 @@
   name: Decodo
   site: https://decodo.com
   kind: Proxies & scraping APIs
+- id: diting
+  name: Diting
+  site: https://diting.aginx.net
+  kind: Open-source Rust + V8 web engine
 - id: firecrawl
   name: Firecrawl
   site: https://firecrawl.dev

@@ -443,6 +443,20 @@
   skills_sh: d4vinci/scrapling/scrapling-official
   added: 2026-11-26
 
+- id: diting-official
+  name: diting
+  vendor: diting
+  type: official-tool
+  category: browser-automation
+  repo: yinnho/diting
+  url: https://github.com/yinnho/diting/blob/main/SKILL.md
+  description: Single-binary Rust and V8 browser engine (no Chromium) with ref-based sessions, Firecrawl v1/v2 API, 21-engine search, citation Markdown and CDP.
+  paid_api: false
+  capabilities: [browser-control, js-rendering, markdown-output, search, structured-extraction, open-source]
+  install: npx skills add yinnho/diting
+  skills_sh: yinnho/diting/diting
+  added: 2026-12-17
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------
