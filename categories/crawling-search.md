@@ -7,9 +7,9 @@ Crawl whole sites, search the web and turn pages into clean markdown or JSON.
 
 ## Official
 
-- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) by [Firecrawl](https://firecrawl.dev) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 709 (+1 this week) · ⬇ 82.3K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
-- [**tavily-search**](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) by [Tavily](https://tavily.com) - Web search, URL extraction, site mapping and whole-site crawling through the Tavily CLI.<br><sub>⭐ 503 (+3 this week) · ⬇ 43.5K · 🔑 API key · `Search` · `Crawl` · `Markdown`</sub>
-- [**search**](https://github.com/brightdata/skills/tree/main/skills/search) by [Bright Data](https://brightdata.com) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 273 · ⬇ 8K · 🔑 API key · `Search` · `JSON`</sub>
+- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) by [Firecrawl](https://firecrawl.dev) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 709 · ⬇ 82.3K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
+- [**tavily-search**](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) by [Tavily](https://tavily.com) - Web search, URL extraction, site mapping and whole-site crawling through the Tavily CLI.<br><sub>⭐ 503 (+2 this week) · ⬇ 43.6K · 🔑 API key · `Search` · `Crawl` · `Markdown`</sub>
+- [**search**](https://github.com/brightdata/skills/tree/main/skills/search) by [Bright Data](https://brightdata.com) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 274 (+1 this week) · ⬇ 8K · 🔑 API key · `Search` · `JSON`</sub>
 - [**scrapfly-extraction, scrapfly-crawler, scrapfly-browser and more**](https://github.com/scrapfly/skills/tree/main/skills) by [Scrapfly](https://scrapfly.io) - LLM and template extraction, whole-site crawling, cloud Playwright browsers, plus CLI and TypeScript, Go and Rust SDK skills.<br><sub>⭐ 5 · 🔑 API key · `Crawl` · `JSON` · `Browser` · `SDK`</sub>
 
 <details><summary>Install</summary>
@@ -25,7 +25,7 @@ npx skills add scrapfly/skills
 
 ## Community
 
-- [**doc-scraper**](https://github.com/jmagly/ai-writing-guide/tree/main/agentic/code/addons/doc-intelligence/skills/doc-scraper) by [@jmagly](https://github.com/jmagly) - Turn a documentation website into organized reference files, or into a new agent skill.<br><sub>⭐ 237† (+2 this week) · 🆓 Free · `Crawl` · `Markdown`</sub>
+- [**doc-scraper**](https://github.com/jmagly/ai-writing-guide/tree/main/agentic/code/addons/doc-intelligence/skills/doc-scraper) by [@jmagly](https://github.com/jmagly) - Turn a documentation website into organized reference files, or into a new agent skill.<br><sub>⭐ 238† (+1 this week) · 🆓 Free · `Crawl` · `Markdown`</sub>
 - [**web-scraper**](https://github.com/igosuki/claude-skills/tree/main/web-scraper) by [@igosuki](https://github.com/igosuki) - Recursively crawl pages concurrently and extract clean text for building datasets.<br><sub>⭐ 1† · ⬇ 57 · 🆓 Free · `Crawl`</sub>
 
 <details><summary>Install</summary>
