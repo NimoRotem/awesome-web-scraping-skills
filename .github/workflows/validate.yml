@@ -7,11 +7,17 @@ on:
       - "scripts/**"
       - "shared/**"
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2 # check_install.py compares with the base branch
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -21,3 +27,8 @@ jobs:
         run: python scripts/validate.py
       - name: Check the README still renders
         run: python scripts/render.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check new install commands find a skill
+        run: python scripts/check_install.py
