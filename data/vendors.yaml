@@ -30,6 +30,10 @@
   name: Decodo
   site: https://decodo.com
   kind: Proxies & scraping APIs
+- id: everyinfra
+  name: EveryInfra
+  site: https://everyinfra.com
+  kind: Web data, search & CAPTCHA APIs
 - id: firecrawl
   name: Firecrawl
   site: https://firecrawl.dev
