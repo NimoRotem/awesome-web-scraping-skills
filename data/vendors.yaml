@@ -34,6 +34,10 @@
   name: EveryInfra
   site: https://everyinfra.com
   kind: Web data, search & CAPTCHA APIs
+- id: diting
+  name: Diting
+  site: https://diting.aginx.net
+  kind: Open-source Rust + V8 web engine
 - id: firecrawl
   name: Firecrawl
   site: https://firecrawl.dev
