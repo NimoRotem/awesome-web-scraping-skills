@@ -814,6 +814,20 @@
   install: see https://github.com/PleasePrompto/google-ai-mode-skill
   added: 2026-11-26
 
+- id: tubeagentkit-youtube-transcript
+  name: youtube-transcript
+  author: tubeagentkit
+  type: community
+  category: platform-specific
+  repo: tubeagentkit/youtube-transcript-skills
+  url: https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript
+  description: Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add tubeagentkit/youtube-transcript-skills --skill youtube-transcript
+  skills_sh: tubeagentkit/youtube-transcript-skills/youtube-transcript
+  added: 2026-12-17
+
 - id: composio-scraping-wrappers
   name: firecrawl-automation, scrapingbee-automation, zenrows-automation
   author: ComposioHQ
