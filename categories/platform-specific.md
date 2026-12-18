@@ -7,14 +7,14 @@ Skills built for one platform or data source (social networks, e-commerce, SERPs
 
 ## Official
 
-- [**xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text**](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) by [LinkDigest](https://linkdigest.dev) - Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.<br><sub>🔑 API key · `JSON` · `Markdown` · `Search`</sub>
-- [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) by [TubeAgentKit](https://getyoutubetranscript.com) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+- [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) by [TubeAgentKit](https://getyoutubetranscript.com) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>⭐ 42 · ⬇ 36 · 🔑 API key · `JSON` · `Search`</sub>
+- [**xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text**](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) by [LinkDigest](https://linkdigest.dev) - Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.<br><sub>⭐ 5 · 🔑 API key · `JSON` · `Markdown` · `Search`</sub>
 
 <details><summary>Install</summary>
 
 ```bash
-npx skills add jcaiagent7143-ui/linkdigest-mcp
 npx skills add tubeagentkit/youtube-transcript-skills --skill youtube-transcript
+npx skills add jcaiagent7143-ui/linkdigest-mcp
 ```
 
 </details>

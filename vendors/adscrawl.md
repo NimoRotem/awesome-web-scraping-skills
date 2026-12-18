@@ -7,9 +7,9 @@ Cloud browsers and web data extraction API · [https://www.adscrawl.net](https:/
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [adscrawl-browser](https://github.com/AdsCrawl/skills/tree/main/skills) | Browser Automation | – | – | 0.0 |
+| [adscrawl-browser](https://github.com/AdsCrawl/skills/tree/main/skills) | Browser Automation | 2 | – | 13.0 |
 
-- [**adscrawl-browser**](https://github.com/AdsCrawl/skills/tree/main/skills) - Read rendered pages, extract JSON, capture PNG screenshots, or automate temporary and saved AdsCrawl browsers through CDP.<br><sub>🔑 API key · `Browser` · `JS` · `JSON` · `Markdown`</sub>
+- [**adscrawl-browser**](https://github.com/AdsCrawl/skills/tree/main/skills) - Read rendered pages, extract JSON, capture PNG screenshots, or automate temporary and saved AdsCrawl browsers through CDP.<br><sub>⭐ 2 · 🔑 API key · `Browser` · `JS` · `JSON` · `Markdown`</sub>
 
 <details><summary>Install</summary>
 

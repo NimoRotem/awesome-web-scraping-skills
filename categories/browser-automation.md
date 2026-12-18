@@ -10,13 +10,13 @@ Let the agent drive a real (local or cloud) browser to click, scroll, log in and
 - [**agent-browser**](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) by [Vercel Labs](https://github.com/vercel-labs/agent-browser) - Fast Rust CLI for browser automation over CDP, using accessibility-tree refs. Includes derive-client, which turns recorded traffic into an API client.<br><sub>⭐ 56.5K (+362 this week) · ⬇ 2.1M · 🆓 Free · `Browser` · `JS`</sub>
 - [**playwright-cli**](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) by [Microsoft](https://playwright.dev) - Drive a browser with Playwright CLI commands for navigation, forms, screenshots and data extraction.<br><sub>⭐ 16.1K (+127 this week) · ⬇ 247.6K · 🆓 Free · `Browser` · `JS`</sub>
 - [**browser, fetch, functions and more**](https://github.com/browserbase/skills/tree/main/skills) by [Browserbase](https://www.browserbase.com) - Automate cloud browsers with the browse CLI, fetch pages through the Fetch API, and deploy browser automations as serverless functions.<br><sub>⭐ 3.8K (+1 this week) · ⬇ 6.2K · 🔑 API key · `Browser` · `JS` · `Anti-bot`</sub>
-- [**browser-use skills**](https://docs.browser-use.com/open-source/examples/skills/overview) by [Browser Use](https://browser-use.com) - Skill bundles that teach coding agents to use the Browser Use agent framework.<br><sub>⭐ 123.8K (+570 this week) · 🆓 Free · `Browser`</sub>
+- [**use-tinyfish**](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) by [TinyFish](https://www.tinyfish.ai) - Search the web, fetch URLs as markdown, and run a web agent that clicks, fills forms and returns JSON, through the TinyFish CLI.<br><sub>⭐ 2.4K† · ⬇ 3.9K · 🔑 API key · `Search` · `JS` · `Markdown` · `Browser` · `JSON`</sub>
+- [**browser-use skills**](https://docs.browser-use.com/open-source/examples/skills/overview) by [Browser Use](https://browser-use.com) - Skill bundles that teach coding agents to use the Browser Use agent framework.<br><sub>⭐ 123.8K (+571 this week) · 🆓 Free · `Browser`</sub>
 - [**steel-browser, steel-developer and more**](https://github.com/steel-dev/skills) by [Steel](https://steel.dev) - Live cloud browser sessions for scraping, clicking, filling forms, screenshots and PDFs, plus build and debugging skills.<br><sub>⭐ 6 (+1 this week) · ⬇ 1K · 🔑 API key · `Browser` · `JS`</sub>
 - [**browser**](https://github.com/brightdata/skills/tree/main/skills/browser) by [Bright Data](https://brightdata.com) - Move Playwright, Puppeteer or Selenium scripts that get blocked locally onto Bright Data's cloud Browser API over CDP.<br><sub>⭐ 274 (+1 this week) · 🔑 API key · `Browser` · `Anti-bot` · `Proxies`</sub>
-- [**adscrawl-browser**](https://github.com/AdsCrawl/skills/tree/main/skills) by [AdsCrawl](https://www.adscrawl.net) - Read rendered pages, extract JSON, capture PNG screenshots, or automate temporary and saved AdsCrawl browsers through CDP.<br><sub>🔑 API key · `Browser` · `JS` · `JSON` · `Markdown`</sub>
+- [**diting**](https://github.com/yinnho/diting/blob/main/SKILL.md) by [Diting](https://diting.aginx.net) - Read JavaScript-rendered pages as Markdown, search the web and click through sites with a self-hosted browser engine that runs without Chromium.<br><sub>⭐ 18 · ⬇ 1 · 🆓 Free · `Browser` · `JS` · `Markdown` · `Search` · `JSON`</sub>
+- [**adscrawl-browser**](https://github.com/AdsCrawl/skills/tree/main/skills) by [AdsCrawl](https://www.adscrawl.net) - Read rendered pages, extract JSON, capture PNG screenshots, or automate temporary and saved AdsCrawl browsers through CDP.<br><sub>⭐ 2 · 🔑 API key · `Browser` · `JS` · `JSON` · `Markdown`</sub>
 - [**scrapeless-scraping-browser**](https://ai.scrapeless.com/en/blog/scrapeless-ai-agent-install) by [Scrapeless](https://www.scrapeless.com) - Drive the Scrapeless anti-detect cloud browser from the agent.<br><sub>🔑 API key · `Browser` · `Anti-bot`</sub>
-- [**use-tinyfish**](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) by [TinyFish](https://www.tinyfish.ai) - Search the web, fetch URLs as markdown, and run a web agent that clicks, fills forms and returns JSON, through the TinyFish CLI.<br><sub>🔑 API key · `Search` · `JS` · `Markdown` · `Browser` · `JSON`</sub>
-- [**diting**](https://github.com/yinnho/diting/blob/main/SKILL.md) by [Diting](https://diting.aginx.net) - Read JavaScript-rendered pages as Markdown, search the web and click through sites with a self-hosted browser engine that runs without Chromium.<br><sub>🆓 Free · `Browser` · `JS` · `Markdown` · `Search` · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -24,13 +24,13 @@ Let the agent drive a real (local or cloud) browser to click, scroll, log in and
 npx skills add vercel-labs/agent-browser
 npx skills add microsoft/playwright-cli --skill playwright-cli
 npx skills add browserbase/skills
+npx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish
 npx skills add https://github.com/browser-use/browser-use
 npx skills add steel-dev/skills
 npx skills add brightdata/skills --skill browser
+npx skills add yinnho/diting
 npx skills add AdsCrawl/skills
 npm install -g scrapeless-scraping-browser
-npx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish
-npx skills add yinnho/diting
 ```
 
 </details>
