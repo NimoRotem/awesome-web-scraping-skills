@@ -138,3 +138,15 @@
   name: API Anything
   site: https://github.com/goodnight000/api-anything
   kind: Open-source tool for calling websites as JSON APIs
+- id: linkdigest
+  name: LinkDigest
+  site: https://linkdigest.dev
+  kind: Social post and video to text API
+- id: aurelix
+  name: Aurelix
+  site: https://apify.com/aurelix
+  kind: Pre-built scrapers on Apify
+- id: tubeagentkit
+  name: TubeAgentKit
+  site: https://getyoutubetranscript.com
+  kind: YouTube transcript & data API
