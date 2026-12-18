@@ -61,6 +61,10 @@
   name: ScrapeAtlas
   site: https://scrapeatlas.com
   kind: Social media data API
+- id: samedaydesk
+  name: SameDayDesk
+  site: https://agents.samedaydesk.com
+  kind: Hosted web extraction API
 - id: scrapegraphai
   name: ScrapeGraphAI
   site: https://scrapegraphai.com
