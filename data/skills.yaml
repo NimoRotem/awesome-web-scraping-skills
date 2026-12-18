@@ -371,6 +371,19 @@
   install: see https://docs.olostep.com/integrations/clawhub
   added: 2026-11-26
 
+- id: adscrawl-browser
+  name: adscrawl-browser
+  vendor: adscrawl
+  type: official-vendor
+  category: browser-automation
+  repo: AdsCrawl/skills
+  url: https://github.com/AdsCrawl/skills/tree/main/skills
+  description: Read rendered pages, extract JSON, capture PNG screenshots, or automate temporary and saved AdsCrawl browsers through CDP.
+  paid_api: true
+  capabilities: [browser-control, js-rendering, structured-extraction, markdown-output]
+  install: Download the repository and copy skills/ to your agent's skill directory; see README.md.
+  added: 2026-12-16
+
 - id: browserbase-skills
   name: browser, fetch, functions and more
   vendor: browserbase

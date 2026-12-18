@@ -1,6 +1,11 @@
 # Vendors that publish official web scraping agent skills.
 # `id` is referenced by `vendor:` in skills.yaml.
 
+- id: adscrawl
+  name: AdsCrawl
+  site: https://www.adscrawl.net
+  kind: Cloud browsers and web data extraction API
+
 - id: apify
   name: Apify
   site: https://apify.com
