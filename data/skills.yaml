@@ -424,6 +424,18 @@
   install: npx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish
   skills_sh: tinyfish-io/tinyfish-cookbook/use-tinyfish
   added: 2026-12-10
+- id: searchapi-skill
+  name: searchapi
+  vendor: searchapi
+  type: official-vendor
+  category: crawling-search
+  repo: SearchApi/Agent-skills
+  url: https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi
+  description: Get Google, Bing, YouTube, Amazon, Maps, Shopping, News and other search results through the SearchApi API (JSON) or its hosted MCP server, and fetch the HTML of any public page, with or without running its JavaScript.
+  paid_api: true
+  capabilities: [search, structured-extraction, js-rendering]
+  install: npx skills add searchapi/agent-skills
+  added: 2026-12-15
 
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
