@@ -28,11 +28,15 @@ The README is **generated**, so never edit it directly. Instead:
 - It's a real Agent Skill (a `SKILL.md`) or a Claude Code plugin that ships skills, not just an MCP server or a library.
 - It works and is maintained, or is new enough to be given the benefit of the doubt.
 - The description is one plain sentence about what it does. "Best", "#1", "ultimate" and similar words are rejected by the validator.
+- Leave prices and counts (platforms, APIs, endpoints) out of the description. They go out of date.
+- The install command works. For `npx skills add` commands, a check on your PR confirms that the skill is found.
 
 ## Official vs community
 
 - **Official**: published by the company or open-source project behind the tool the skill uses.
 - **Community**: everything else, including skills that wrap a vendor's API but aren't published by that vendor.
+
+If you publish both the skill and the tool, API or Actors it uses, it's **official**: use `official-vendor`, or `official-tool` for an open-source project, and add yourself to `data/vendors.yaml`.
 
 ## Vendors
 
