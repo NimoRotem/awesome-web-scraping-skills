@@ -7,7 +7,7 @@
 
 **A curated, auto-ranked list of [Agent Skills](https://agentskills.io) that teach Claude Code, Cursor, Codex and other AI agents to scrape the web.**
 
-![Skills](https://img.shields.io/badge/skills-48-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-21-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-17-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--18-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
+![Skills](https://img.shields.io/badge/skills-63-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-36-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-20-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--18-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
 
 <sub>Stats refreshed daily · Ranked by GitHub stars + installs · Curated by <a href="https://www.reddit.com/r/WebScrapingInsider/">The Web Scraping Insider</a></sub>
 
@@ -345,6 +345,48 @@ git clone https://github.com/zytelabs/claude-webscraping-skills ~/.claude/skills
 
 </details>
 
+### AdsCrawl
+
+<sub>Cloud browsers and web data extraction API · [www.adscrawl.net](https://www.adscrawl.net) · [all AdsCrawl skills](vendors/adscrawl.md)</sub>
+
+- [**adscrawl-browser**](https://github.com/AdsCrawl/skills/tree/main/skills) - Read rendered pages, extract JSON, capture PNG screenshots, or automate temporary and saved AdsCrawl browsers through CDP.<br><sub>🔑 API key · `Browser` · `JS` · `JSON` · `Markdown`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add AdsCrawl/skills
+```
+
+</details>
+
+### API Anything
+
+<sub>Open-source tool for calling websites as JSON APIs · [github.com/goodnight000/api-anything](https://github.com/goodnight000/api-anything) · [all API Anything skills](vendors/api-anything.md)</sub>
+
+- [**api-anything**](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) - Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.<br><sub>🆓 Free · `JSON`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add goodnight000/api-anything
+```
+
+</details>
+
+### Aurelix
+
+<sub>Pre-built scrapers on Apify · [apify.com/aurelix](https://apify.com/aurelix) · [all Aurelix skills](vendors/aurelix.md)</sub>
+
+- [**google-maps-leads, sports-odds-history, amazon-best-sellers and more**](https://github.com/Aurelix-Solutions-Hub/aurelix-skills/tree/main/skills) - 15 skills that pick the right Aurelix Actor on Apify for leads, jobs, e-commerce, ad libraries, public records, reviews, transcripts and sports odds, with exact inputs and per-result prices.<br><sub>🔑 API key · `JSON`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add Aurelix-Solutions-Hub/aurelix-skills
+```
+
+</details>
+
 ### Decodo
 
 <sub>Proxies & scraping APIs · [decodo.com](https://decodo.com) · [all Decodo skills](vendors/decodo.md)</sub>
@@ -355,6 +397,76 @@ git clone https://github.com/zytelabs/claude-webscraping-skills ~/.claude/skills
 
 ```bash
 see https://decodo.com/agent-skills
+```
+
+</details>
+
+### Diting
+
+<sub>Open-source Rust + V8 web engine · [diting.aginx.net](https://diting.aginx.net) · [all Diting skills](vendors/diting.md)</sub>
+
+- [**diting**](https://github.com/yinnho/diting/blob/main/SKILL.md) - Read JavaScript-rendered pages as Markdown, search the web and click through sites with a self-hosted browser engine that runs without Chromium.<br><sub>🆓 Free · `Browser` · `JS` · `Markdown` · `Search` · `JSON`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add yinnho/diting
+```
+
+</details>
+
+### EveryInfra
+
+<sub>Web data, search & CAPTCHA APIs · [everyinfra.com](https://everyinfra.com) · [all EveryInfra skills](vendors/everyinfra.md)</sub>
+
+- [**everyinfra**](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) - Get structured public data from social and e-commerce platforms, search the web and solve CAPTCHAs through the hosted EveryInfra MCP server.<br><sub>🔑 API key · `Anti-bot` · `JSON` · `Search`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add everyinfra/everyinfra-agent-plugins --skill everyinfra
+```
+
+</details>
+
+### Groundsocial
+
+<sub>Social & web data API · [groundsocial.dev](https://groundsocial.dev) · [all Groundsocial skills](vendors/groundsocial.md)</sub>
+
+- [**brand-mention-scan, creator-vetting, subreddit-research and more**](https://github.com/shivanshmehendiratta/groundsocial-skills) - Research skills (brand mentions, competitor audits, creator vetting, subreddit research, TikTok trends, comment mining, YouTube transcripts) on public data through the Groundsocial API or MCP server.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add shivanshmehendiratta/groundsocial-skills
+```
+
+</details>
+
+### Keenable
+
+<sub>Search & fetch API for AI agents · [keenable.ai](https://keenable.ai) · [all Keenable skills](vendors/keenable.md)</sub>
+
+- [**keenable, keenable-search, keenable-fetch and more**](https://github.com/keenableai/keenable-cli/tree/main/skills) - Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.<br><sub>🆓 Free · `Search` · `Markdown`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add keenableai/keenable-cli
+```
+
+</details>
+
+### LinkDigest
+
+<sub>Social post and video to text API · [linkdigest.dev](https://linkdigest.dev) · [all LinkDigest skills](vendors/linkdigest.md)</sub>
+
+- [**xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text**](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) - Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.<br><sub>🔑 API key · `JSON` · `Markdown` · `Search`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add jcaiagent7143-ui/linkdigest-mcp
 ```
 
 </details>
@@ -373,6 +485,48 @@ see https://docs.olostep.com/integrations/clawhub
 
 </details>
 
+### Piloterr
+
+<sub>Scraping APIs · [www.piloterr.com](https://www.piloterr.com) · [all Piloterr skills](vendors/piloterr.md)</sub>
+
+- [**piloterr-website-capture, piloterr-web-search and more**](https://github.com/piloterr/skills/tree/main/skills) - Company, people, job, product, real estate and social profile lookups on popular sites, plus web search, crawling, screenshots and unlocking of public pages through the Piloterr API.<br><sub>🔑 API key · `JSON` · `Anti-bot` · `Search` · `Crawl`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add piloterr/skills --all
+```
+
+</details>
+
+### SameDayDesk
+
+<sub>Hosted web extraction API · [agents.samedaydesk.com](https://agents.samedaydesk.com) · [all SameDayDesk skills](vendors/samedaydesk.md)</sub>
+
+- [**web-extract**](https://github.com/epistemedeus/x402-url-extractor/tree/master/plugins/samedaydesk-extract/skills/web-extract) - Read one to five public HTTPS pages per request as structured JSON through the pay-per-call SameDayDesk API.<br><sub>🔑 API key · `JSON`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add epistemedeus/x402-url-extractor --skill web-extract
+```
+
+</details>
+
+### ScrapeAtlas
+
+<sub>Social media data API · [scrapeatlas.com](https://scrapeatlas.com) · [all ScrapeAtlas skills](vendors/scrapeatlas.md)</sub>
+
+- [**outlier-post-finder, comment-mining, social-listening-brief and more**](https://github.com/ScrapeAtlas/social-media-agent-skills) - Research workflows (outlier posts, comment mining, transcripts, social listening, ad teardowns, influencer prospecting) on public social media data through the ScrapeAtlas API or MCP server.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add ScrapeAtlas/social-media-agent-skills
+```
+
+</details>
+
 ### Scrapeless
 
 <sub>Scraping browser & APIs · [www.scrapeless.com](https://www.scrapeless.com) · [all Scrapeless skills](vendors/scrapeless.md)</sub>
@@ -383,6 +537,62 @@ see https://docs.olostep.com/integrations/clawhub
 
 ```bash
 npm install -g scrapeless-scraping-browser
+```
+
+</details>
+
+### SearchApi
+
+<sub>Search engine results & scraping API · [www.searchapi.io](https://www.searchapi.io) · [all SearchApi skills](vendors/searchapi.md)</sub>
+
+- [**searchapi**](https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi) - Get Google, Bing, YouTube, Amazon, Maps, Shopping, News and other search results through the SearchApi API (JSON) or its hosted MCP server, and fetch the HTML of any public page, with or without running its JavaScript.<br><sub>🔑 API key · `Search` · `JSON` · `JS`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add searchapi/agent-skills
+```
+
+</details>
+
+### Suprsonic
+
+<sub>Search, scraping & enrichment API · [suprsonic.ai](https://suprsonic.ai) · [all Suprsonic skills](vendors/suprsonic.md)</sub>
+
+- [**suprsonic-web-data**](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) - Search Google (web, News, Shopping, Maps places and reviews) and turn pages into Markdown through the Suprsonic API, including JavaScript-rendered and bot-protected pages.<br><sub>🔑 API key · `Anti-bot` · `JS` · `Search` · `Markdown` · `JSON`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add founden-bot/suprsonic-skills
+```
+
+</details>
+
+### TinyFish
+
+<sub>Web search, fetch & web agent API · [www.tinyfish.ai](https://www.tinyfish.ai) · [all TinyFish skills](vendors/tinyfish.md)</sub>
+
+- [**use-tinyfish**](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) - Search the web, fetch URLs as markdown, and run a web agent that clicks, fills forms and returns JSON, through the TinyFish CLI.<br><sub>🔑 API key · `Search` · `JS` · `Markdown` · `Browser` · `JSON`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish
+```
+
+</details>
+
+### TubeAgentKit
+
+<sub>YouTube transcript & data API · [getyoutubetranscript.com](https://getyoutubetranscript.com) · [all TubeAgentKit skills](vendors/tubeagentkit.md)</sub>
+
+- [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add tubeagentkit/youtube-transcript-skills --skill youtube-transcript
 ```
 
 </details>
@@ -479,9 +689,24 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 | [hasdata agent-skills](https://hasdata.com/integrations/agent-skills) | HasData | ✅ |  |  |  |  |  |  |  |  |
 | [web-scraping](https://github.com/DNYoussef/context-cascade/tree/main/skills/tooling/web-scraping) | @DNYoussef |  |  | ✅ |  |  |  |  |  | ✅ |
 | [fetcher](https://github.com/zytelabs/claude-webscraping-skills) | Zyte | ✅ |  |  |  | ✅ |  |  |  |  |
+| [brand-mention-scan](https://github.com/shivanshmehendiratta/groundsocial-skills) | Groundsocial |  |  |  |  | ✅ | ✅ |  |  |  |
 | [@decodo/agent-skills](https://decodo.com/agent-skills) | Decodo | ✅ |  |  |  |  |  | ✅ | ✅ |  |
+| [keenable](https://github.com/keenableai/keenable-cli/tree/main/skills) | Keenable |  |  |  |  |  | ✅ |  | ✅ | ✅ |
 | [Olostep skills](https://docs.olostep.com/integrations/clawhub) | Olostep |  | ✅ |  | ✅ |  |  |  |  |  |
+| [adscrawl-browser](https://github.com/AdsCrawl/skills/tree/main/skills) | AdsCrawl |  | ✅ | ✅ |  | ✅ |  |  | ✅ |  |
 | [scrapeless-scraping-browser](https://ai.scrapeless.com/en/blog/scrapeless-ai-agent-install) | Scrapeless | ✅ |  | ✅ |  |  |  |  |  |  |
+| [piloterr-website-capture](https://github.com/piloterr/skills/tree/main/skills) | Piloterr | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
+| [use-tinyfish](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) | TinyFish |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
+| [searchapi](https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi) | SearchApi |  | ✅ |  |  | ✅ | ✅ |  |  |  |
+| [outlier-post-finder](https://github.com/ScrapeAtlas/social-media-agent-skills) | ScrapeAtlas |  |  |  |  | ✅ | ✅ |  |  |  |
+| [everyinfra](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) | EveryInfra | ✅ |  |  |  | ✅ | ✅ |  |  |  |
+| [suprsonic-web-data](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) | Suprsonic | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
+| [web-extract](https://github.com/epistemedeus/x402-url-extractor/tree/master/plugins/samedaydesk-extract/skills/web-extract) | SameDayDesk |  |  |  |  | ✅ |  |  |  |  |
+| [diting](https://github.com/yinnho/diting/blob/main/SKILL.md) | Diting |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
+| [xiaohongshu-note-to-text](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) | LinkDigest |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+| [youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) | TubeAgentKit |  |  |  |  | ✅ | ✅ |  |  |  |
+| [api-anything](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) | API Anything |  |  |  |  | ✅ |  |  |  | ✅ |
+| [google-maps-leads](https://github.com/Aurelix-Solutions-Hub/aurelix-skills/tree/main/skills) | Aurelix |  |  |  |  | ✅ |  |  |  |  |
 
 **Anti-bot**: Handles bot detection, CAPTCHAs or WAFs such as Cloudflare · **JS**: Renders JavaScript-heavy pages · **Browser**: Drives an interactive browser session (clicks, forms, logins) · **Crawl**: Crawls multiple pages or whole sites · **JSON**: Returns structured data (JSON / schemas), not just page text · **Search**: Web or SERP search · **Proxies**: Configures or rotates proxies · **Markdown**: Returns LLM-ready markdown · **OSS**: Free and open source; no paid account required
 
@@ -489,15 +714,15 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 
 ## Browse by category
 
-- [🛡️ Scraping APIs & Unblockers](categories/scraping-apis.md) (13) - Hosted APIs that fetch pages for you and deal with blocks, CAPTCHAs and JavaScript.
-- [🌐 Browser Automation](categories/browser-automation.md) (10) - Let the agent drive a real (local or cloud) browser to click, scroll, log in and extract.
-- [🕸️ Crawling, Search & Extraction](categories/crawling-search.md) (6) - Crawl whole sites, search the web and turn pages into clean markdown or JSON.
+- [🛡️ Scraping APIs & Unblockers](categories/scraping-apis.md) (15) - Hosted APIs that fetch pages for you and deal with blocks, CAPTCHAs and JavaScript.
+- [🌐 Browser Automation](categories/browser-automation.md) (13) - Let the agent drive a real (local or cloud) browser to click, scroll, log in and extract.
+- [🕸️ Crawling, Search & Extraction](categories/crawling-search.md) (9) - Crawl whole sites, search the web and turn pages into clean markdown or JSON.
 - [🔀 Proxies](categories/proxies.md) (1) - Configure proxy pools, geo-targeting and rotation correctly.
-- [📦 Pre-built Scrapers & Data Feeds](categories/pre-built-scrapers.md) (2) - Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…).
+- [📦 Pre-built Scrapers & Data Feeds](categories/pre-built-scrapers.md) (6) - Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…).
 - [🛠️ Scraper Building & SDKs](categories/scraper-building.md) (4) - Skills that help the agent write, deploy and maintain scraper code.
-- [🧩 Open-Source Libraries](categories/open-source.md) (3) - Skills for free, self-hosted scraping libraries. No API key needed.
+- [🧩 Open-Source Libraries](categories/open-source.md) (4) - Skills for free, self-hosted scraping libraries. No API key needed.
 - [📚 General Scraping Guides](categories/guides.md) (6) - Community skills that teach scraping techniques and best practices.
-- [🎯 Platform-Specific](categories/platform-specific.md) (3) - Skills built for one platform or data source (social networks, e-commerce, SERPs).
+- [🎯 Platform-Specific](categories/platform-specific.md) (5) - Skills built for one platform or data source (social networks, e-commerce, SERPs).
 
 ## Related lists and directories
 

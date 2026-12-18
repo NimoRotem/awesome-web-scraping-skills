@@ -5,6 +5,20 @@ Skills built for one platform or data source (social networks, e-commerce, SERPs
 
 [← Back to the list](../README.md)
 
+## Official
+
+- [**xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text**](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) by [LinkDigest](https://linkdigest.dev) - Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.<br><sub>🔑 API key · `JSON` · `Markdown` · `Search`</sub>
+- [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) by [TubeAgentKit](https://getyoutubetranscript.com) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add jcaiagent7143-ui/linkdigest-mcp
+npx skills add tubeagentkit/youtube-transcript-skills --skill youtube-transcript
+```
+
+</details>
+
 ## Community
 
 - [**pp-scrape-creators**](https://github.com/mvanhorn/printing-press-library/tree/main/cli-skills/pp-scrape-creators) by [@mvanhorn](https://github.com/mvanhorn) - Query Scrape Creators endpoints across 28 social platforms, with a local store for cross-platform queries.<br><sub>⭐ 2.2K† (+10 this week) · ⬇ 587 · 🔑 API key · `JSON`</sub>

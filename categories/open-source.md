@@ -8,11 +8,13 @@ Skills for free, self-hosted scraping libraries. No API key needed.
 ## Official
 
 - [**scrapling-official**](https://github.com/D4Vinci/Scrapling/tree/main/agent-skill/Scrapling-Skill) by [Scrapling](https://github.com/D4Vinci/Scrapling) - Adaptive scraping framework with stealth fetching, Cloudflare Turnstile handling, spiders and CLI extraction.<br><sub>⭐ 109.8K (+757 this week) · ⬇ 8.7K · 🆓 Free · `Anti-bot` · `JS` · `Crawl`</sub>
+- [**api-anything**](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) by [API Anything](https://github.com/goodnight000/api-anything) - Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.<br><sub>🆓 Free · `JSON`</sub>
 
 <details><summary>Install</summary>
 
 ```bash
 npx skills add d4vinci/scrapling --skill scrapling-official
+npx skills add goodnight000/api-anything
 ```
 
 </details>

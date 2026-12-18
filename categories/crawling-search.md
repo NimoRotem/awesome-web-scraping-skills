@@ -11,6 +11,9 @@ Crawl whole sites, search the web and turn pages into clean markdown or JSON.
 - [**tavily-search**](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) by [Tavily](https://tavily.com) - Web search, URL extraction, site mapping and whole-site crawling through the Tavily CLI.<br><sub>⭐ 503 (+1 this week) · ⬇ 43.7K · 🔑 API key · `Search` · `Crawl` · `Markdown`</sub>
 - [**search**](https://github.com/brightdata/skills/tree/main/skills/search) by [Bright Data](https://brightdata.com) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 274 (+1 this week) · ⬇ 8K · 🔑 API key · `Search` · `JSON`</sub>
 - [**scrapfly-extraction, scrapfly-crawler, scrapfly-browser and more**](https://github.com/scrapfly/skills/tree/main/skills) by [Scrapfly](https://scrapfly.io) - LLM and template extraction, whole-site crawling, cloud Playwright browsers, plus CLI and TypeScript, Go and Rust SDK skills.<br><sub>⭐ 5 · 🔑 API key · `Crawl` · `JSON` · `Browser` · `SDK`</sub>
+- [**keenable, keenable-search, keenable-fetch and more**](https://github.com/keenableai/keenable-cli/tree/main/skills) by [Keenable](https://keenable.ai) - Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.<br><sub>🆓 Free · `Search` · `Markdown`</sub>
+- [**searchapi**](https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi) by [SearchApi](https://www.searchapi.io) - Get Google, Bing, YouTube, Amazon, Maps, Shopping, News and other search results through the SearchApi API (JSON) or its hosted MCP server, and fetch the HTML of any public page, with or without running its JavaScript.<br><sub>🔑 API key · `Search` · `JSON` · `JS`</sub>
+- [**web-extract**](https://github.com/epistemedeus/x402-url-extractor/tree/master/plugins/samedaydesk-extract/skills/web-extract) by [SameDayDesk](https://agents.samedaydesk.com) - Read one to five public HTTPS pages per request as structured JSON through the pay-per-call SameDayDesk API.<br><sub>🔑 API key · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -19,6 +22,9 @@ npx skills add firecrawl/cli
 npx skills add tavily-ai/skills --skill tavily-search
 npx skills add brightdata/skills --skill search
 npx skills add scrapfly/skills
+npx skills add keenableai/keenable-cli
+npx skills add searchapi/agent-skills
+npx skills add epistemedeus/x402-url-extractor --skill web-extract
 ```
 
 </details>

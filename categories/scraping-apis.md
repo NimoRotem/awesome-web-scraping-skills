@@ -19,6 +19,8 @@ Hosted APIs that fetch pages for you and deal with blocks, CAPTCHAs and JavaScri
 - [**fetcher, parser, scrapy and more**](https://github.com/zytelabs/claude-webscraping-skills) by [Zyte](https://www.zyte.com) - Fetch HTML through the Zyte API with fallback, generate parsers and selectors with AI, work with Scrapy, and take screenshots.<br><sub>⭐ 6 (+1 this week) · 🔑 API key · `Anti-bot` · `JSON` · `SDK`</sub>
 - [**@decodo/agent-skills**](https://decodo.com/agent-skills) by [Decodo](https://decodo.com) - Route web data tasks and failed fetches to the Decodo CLI, MCP server or API, returning markdown by default.<br><sub>🔑 API key · `Anti-bot` · `Proxies` · `Markdown`</sub>
 - [**Olostep skills**](https://docs.olostep.com/integrations/clawhub) by [Olostep](https://www.olostep.com) - Six core skills for scraping, crawling and batch jobs, plus a bundled MCP server.<br><sub>🔑 API key · `Crawl` · `JS`</sub>
+- [**everyinfra**](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) by [EveryInfra](https://everyinfra.com) - Get structured public data from social and e-commerce platforms, search the web and solve CAPTCHAs through the hosted EveryInfra MCP server.<br><sub>🔑 API key · `Anti-bot` · `JSON` · `Search`</sub>
+- [**suprsonic-web-data**](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) by [Suprsonic](https://suprsonic.ai) - Search Google (web, News, Shopping, Maps places and reviews) and turn pages into Markdown through the Suprsonic API, including JavaScript-rendered and bot-protected pages.<br><sub>🔑 API key · `Anti-bot` · `JS` · `Search` · `Markdown` · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -35,6 +37,8 @@ see https://www.zenrows.com/agents/skills
 git clone https://github.com/zytelabs/claude-webscraping-skills ~/.claude/skills/zyte
 see https://decodo.com/agent-skills
 see https://docs.olostep.com/integrations/clawhub
+npx skills add everyinfra/everyinfra-agent-plugins --skill everyinfra
+npx skills add founden-bot/suprsonic-skills
 ```
 
 </details>
