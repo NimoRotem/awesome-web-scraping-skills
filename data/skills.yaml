@@ -188,6 +188,18 @@
   install: npx skills add apify/awesome-skills
   added: 2026-11-26
 
+- id: groundsocial-skills
+  name: brand-mention-scan, creator-vetting, subreddit-research and more
+  vendor: groundsocial
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: shivanshmehendiratta/groundsocial-skills
+  description: Research skills (brand mentions, competitor audits, creator vetting, subreddit research, TikTok trends, comment mining, YouTube transcripts) on public data through the Groundsocial API or MCP server.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add shivanshmehendiratta/groundsocial-skills
+  added: 2026-12-04
+
 - id: zyte-webscraping-skills
   name: fetcher, parser, scrapy and more
   vendor: zyte
@@ -319,6 +331,20 @@
   skills_sh: tavily-ai/skills/tavily-search
   added: 2026-11-26
 
+- id: keenable-cli-skills
+  name: keenable, keenable-search, keenable-fetch and more
+  vendor: keenable
+  type: official-vendor
+  category: crawling-search
+  repo: keenableai/keenable-cli
+  url: https://github.com/keenableai/keenable-cli/tree/main/skills
+  description: Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.
+  paid_api: false
+  capabilities: [search, markdown-output]
+  install: npx skills add keenableai/keenable-cli
+  skills_sh: keenableai/keenable-cli/keenable
+  added: 2026-12-09
+
 - id: xcrawl-skills
   name: xcrawl-scrape, xcrawl-crawl
   vendor: xcrawl
@@ -344,6 +370,19 @@
   capabilities: [crawling, js-rendering]
   install: see https://docs.olostep.com/integrations/clawhub
   added: 2026-11-26
+
+- id: adscrawl-browser
+  name: adscrawl-browser
+  vendor: adscrawl
+  type: official-vendor
+  category: browser-automation
+  repo: AdsCrawl/skills
+  url: https://github.com/AdsCrawl/skills/tree/main/skills
+  description: Read rendered pages, extract JSON, capture PNG screenshots, or automate temporary and saved AdsCrawl browsers through CDP.
+  paid_api: true
+  capabilities: [browser-control, js-rendering, structured-extraction, markdown-output]
+  install: npx skills add AdsCrawl/skills
+  added: 2026-12-16
 
 - id: browserbase-skills
   name: browser, fetch, functions and more
@@ -383,6 +422,69 @@
   capabilities: [browser-control, anti-bot]
   install: npm install -g scrapeless-scraping-browser
   added: 2026-11-26
+
+- id: piloterr-skills
+  name: piloterr-website-capture, piloterr-web-search and more
+  vendor: piloterr
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: piloterr/skills
+  url: https://github.com/piloterr/skills/tree/main/skills
+  description: Company, people, job, product, real estate and social profile lookups on popular sites, plus web search, crawling, screenshots and unlocking of public pages through the Piloterr API.
+  paid_api: true
+  capabilities: [structured-extraction, anti-bot, search, crawling]
+  install: npx skills add piloterr/skills --all
+  added: 2026-12-05
+- id: tinyfish-use-tinyfish
+  name: use-tinyfish
+  vendor: tinyfish
+  type: official-vendor
+  category: browser-automation
+  repo: tinyfish-io/tinyfish-cookbook
+  catalog: true
+  url: https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish
+  description: Search the web, fetch URLs as markdown, and run a web agent that clicks, fills forms and returns JSON, through the TinyFish CLI.
+  paid_api: true
+  capabilities: [search, js-rendering, markdown-output, browser-control, structured-extraction]
+  install: npx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish
+  skills_sh: tinyfish-io/tinyfish-cookbook/use-tinyfish
+  added: 2026-12-10
+- id: searchapi-skill
+  name: searchapi
+  vendor: searchapi
+  type: official-vendor
+  category: crawling-search
+  repo: SearchApi/Agent-skills
+  url: https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi
+  description: Get Google, Bing, YouTube, Amazon, Maps, Shopping, News and other search results through the SearchApi API (JSON) or its hosted MCP server, and fetch the HTML of any public page, with or without running its JavaScript.
+  paid_api: true
+  capabilities: [search, structured-extraction, js-rendering]
+  install: npx skills add searchapi/agent-skills
+  added: 2026-12-15
+- id: scrapeatlas-social-media-agent-skills
+  name: outlier-post-finder, comment-mining, social-listening-brief and more
+  vendor: scrapeatlas
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: ScrapeAtlas/social-media-agent-skills
+  description: Research workflows (outlier posts, comment mining, transcripts, social listening, ad teardowns, influencer prospecting) on public social media data through the ScrapeAtlas API or MCP server.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add ScrapeAtlas/social-media-agent-skills
+  added: 2026-12-09
+- id: everyinfra-agent-plugins
+  name: everyinfra
+  vendor: everyinfra
+  type: official-vendor
+  category: scraping-apis
+  repo: everyinfra/everyinfra-agent-plugins
+  url: https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra
+  catalog: true
+  description: Get structured public data from social and e-commerce platforms, search the web and solve CAPTCHAs through the hosted EveryInfra MCP server.
+  paid_api: true
+  capabilities: [anti-bot, structured-extraction, search]
+  install: npx skills add everyinfra/everyinfra-agent-plugins --skill everyinfra
+  added: 2026-12-16
 
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
@@ -442,6 +544,46 @@
   install: npx skills add d4vinci/scrapling --skill scrapling-official
   skills_sh: d4vinci/scrapling/scrapling-official
   added: 2026-11-26
+
+- id: suprsonic-web-data
+  name: suprsonic-web-data
+  vendor: suprsonic
+  type: official-vendor
+  category: scraping-apis
+  repo: founden-bot/suprsonic-skills
+  url: https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data
+  description: Search Google (web, News, Shopping, Maps places and reviews) and turn pages into Markdown through the Suprsonic API, including JavaScript-rendered and bot-protected pages.
+  paid_api: true
+  capabilities: [anti-bot, js-rendering, search, markdown-output, structured-extraction]
+  install: npx skills add founden-bot/suprsonic-skills
+  skills_sh: founden-bot/suprsonic-skills/suprsonic-web-data
+  added: 2026-12-11
+- id: samedaydesk-web-extract
+  name: web-extract
+  vendor: samedaydesk
+  type: official-vendor
+  category: crawling-search
+  repo: epistemedeus/x402-url-extractor
+  catalog: true
+  url: https://github.com/epistemedeus/x402-url-extractor/tree/master/plugins/samedaydesk-extract/skills/web-extract
+  description: Read one to five public HTTPS pages per request as structured JSON through the pay-per-call SameDayDesk API.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add epistemedeus/x402-url-extractor --skill web-extract
+  added: 2026-12-11
+- id: diting-official
+  name: diting
+  vendor: diting
+  type: official-tool
+  category: browser-automation
+  repo: yinnho/diting
+  url: https://github.com/yinnho/diting/blob/main/SKILL.md
+  description: Read JavaScript-rendered pages as Markdown, search the web and click through sites with a self-hosted browser engine that runs without Chromium.
+  paid_api: false
+  capabilities: [browser-control, js-rendering, markdown-output, search, structured-extraction, open-source]
+  install: npx skills add yinnho/diting
+  skills_sh: yinnho/diting/diting
+  added: 2026-12-17
 
 # --------------------------------------------------------------------------
 # Community
@@ -660,6 +802,19 @@
   install: npx skills add redfox-data/redfox-community
   added: 2026-11-26
 
+- id: linkdigest-china-social-to-text
+  name: xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text
+  vendor: linkdigest
+  type: official-vendor
+  category: platform-specific
+  repo: jcaiagent7143-ui/linkdigest-mcp
+  url: https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills
+  description: Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.
+  paid_api: true
+  capabilities: [structured-extraction, markdown-output, search]
+  install: npx skills add jcaiagent7143-ui/linkdigest-mcp
+  added: 2026-12-10
+
 - id: pleaseprompto-google-ai-mode
   name: google-ai-mode-skill
   author: PleasePrompto
@@ -671,6 +826,20 @@
   capabilities: [search, browser-control, open-source]
   install: see https://github.com/PleasePrompto/google-ai-mode-skill
   added: 2026-11-26
+
+- id: tubeagentkit-youtube-transcript
+  name: youtube-transcript
+  vendor: tubeagentkit
+  type: official-vendor
+  category: platform-specific
+  repo: tubeagentkit/youtube-transcript-skills
+  url: https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript
+  description: Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add tubeagentkit/youtube-transcript-skills --skill youtube-transcript
+  skills_sh: tubeagentkit/youtube-transcript-skills/youtube-transcript
+  added: 2026-12-17
 
 - id: composio-scraping-wrappers
   name: firecrawl-automation, scrapingbee-automation, zenrows-automation
@@ -685,3 +854,29 @@
   capabilities: [anti-bot]
   install: npx skills add composiohq/awesome-claude-skills
   added: 2026-11-26
+
+- id: api-anything
+  name: api-anything
+  vendor: api-anything
+  type: official-tool
+  category: open-source
+  repo: goodnight000/api-anything
+  url: https://github.com/goodnight000/api-anything/tree/main/skills/api-anything
+  description: Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.
+  paid_api: false
+  capabilities: [structured-extraction, open-source]
+  install: npx skills add goodnight000/api-anything
+  skills_sh: goodnight000/api-anything/api-anything
+  added: 2026-12-11
+- id: aurelix-skills
+  name: google-maps-leads, sports-odds-history, amazon-best-sellers and more
+  vendor: aurelix
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: Aurelix-Solutions-Hub/aurelix-skills
+  url: https://github.com/Aurelix-Solutions-Hub/aurelix-skills/tree/main/skills
+  description: 15 skills that pick the right Aurelix Actor on Apify for leads, jobs, e-commerce, ad libraries, public records, reviews, transcripts and sports odds, with exact inputs and per-result prices.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add Aurelix-Solutions-Hub/aurelix-skills
+  added: 2026-12-12

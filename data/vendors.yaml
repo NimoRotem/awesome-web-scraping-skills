@@ -1,6 +1,11 @@
 # Vendors that publish official web scraping agent skills.
 # `id` is referenced by `vendor:` in skills.yaml.
 
+- id: adscrawl
+  name: AdsCrawl
+  site: https://www.adscrawl.net
+  kind: Cloud browsers and web data extraction API
+
 - id: apify
   name: Apify
   site: https://apify.com
@@ -25,14 +30,30 @@
   name: Decodo
   site: https://decodo.com
   kind: Proxies & scraping APIs
+- id: everyinfra
+  name: EveryInfra
+  site: https://everyinfra.com
+  kind: Web data, search & CAPTCHA APIs
+- id: diting
+  name: Diting
+  site: https://diting.aginx.net
+  kind: Open-source Rust + V8 web engine
 - id: firecrawl
   name: Firecrawl
   site: https://firecrawl.dev
   kind: Scraping & crawling API
+- id: groundsocial
+  name: Groundsocial
+  site: https://groundsocial.dev
+  kind: Social & web data API
 - id: hasdata
   name: HasData
   site: https://hasdata.com
   kind: Scraping APIs
+- id: keenable
+  name: Keenable
+  site: https://keenable.ai
+  kind: Search & fetch API for AI agents
 - id: microsoft
   name: Microsoft
   site: https://playwright.dev
@@ -45,6 +66,18 @@
   name: Oxylabs
   site: https://oxylabs.io
   kind: Proxies, unblocker & scraping APIs
+- id: piloterr
+  name: Piloterr
+  site: https://www.piloterr.com
+  kind: Scraping APIs
+- id: scrapeatlas
+  name: ScrapeAtlas
+  site: https://scrapeatlas.com
+  kind: Social media data API
+- id: samedaydesk
+  name: SameDayDesk
+  site: https://agents.samedaydesk.com
+  kind: Hosted web extraction API
 - id: scrapegraphai
   name: ScrapeGraphAI
   site: https://scrapegraphai.com
@@ -65,14 +98,26 @@
   name: Scrapling
   site: https://github.com/D4Vinci/Scrapling
   kind: Open-source scraping library
+- id: searchapi
+  name: SearchApi
+  site: https://www.searchapi.io
+  kind: Search engine results & scraping API
 - id: steel
   name: Steel
   site: https://steel.dev
   kind: Cloud browsers
+- id: suprsonic
+  name: Suprsonic
+  site: https://suprsonic.ai
+  kind: Search, scraping & enrichment API
 - id: tavily
   name: Tavily
   site: https://tavily.com
   kind: Search & extraction API
+- id: tinyfish
+  name: TinyFish
+  site: https://www.tinyfish.ai
+  kind: Web search, fetch & web agent API
 - id: vercel
   name: Vercel Labs
   site: https://github.com/vercel-labs/agent-browser
@@ -89,3 +134,19 @@
   name: Zyte
   site: https://www.zyte.com
   kind: Scraping API & Scrapy
+- id: api-anything
+  name: API Anything
+  site: https://github.com/goodnight000/api-anything
+  kind: Open-source tool for calling websites as JSON APIs
+- id: linkdigest
+  name: LinkDigest
+  site: https://linkdigest.dev
+  kind: Social post and video to text API
+- id: aurelix
+  name: Aurelix
+  site: https://apify.com/aurelix
+  kind: Pre-built scrapers on Apify
+- id: tubeagentkit
+  name: TubeAgentKit
+  site: https://getyoutubetranscript.com
+  kind: YouTube transcript & data API
