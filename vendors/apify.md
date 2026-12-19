@@ -7,15 +7,15 @@ Scraping platform & Actor marketplace · [https://apify.com](https://apify.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [apify-ultimate-scraper](https://github.com/apify/agent-skills/tree/main/skills/apify-ultimate-scraper) | Pre-built Scrapers & Data Feeds | 2.5K | 17.8K | 69.6 |
-| [apify-actor-development](https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development) | Scraper Building & SDKs | 2.5K | 11.3K | 68.2 |
-| [apify-actorization](https://github.com/apify/agent-skills/tree/main/skills/apify-actorization) | Scraper Building & SDKs | 2.5K | – | 39.3 |
-| [apify-ecommerce, apify-lead-generation and more](https://github.com/apify/awesome-skills/tree/main/skills) | Pre-built Scrapers & Data Feeds | 317 | – | 29.6 |
+| [apify-ultimate-scraper](https://github.com/apify/agent-skills/tree/main/skills/apify-ultimate-scraper) | Pre-built Scrapers & Data Feeds | 2.5K | 17.8K | 69.5 |
+| [apify-actor-development](https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development) | Scraper Building & SDKs | 2.5K | 11.3K | 68.1 |
+| [apify-actorization](https://github.com/apify/agent-skills/tree/main/skills/apify-actorization) | Scraper Building & SDKs | 2.5K | – | 39.2 |
+| [apify-ecommerce, apify-lead-generation and more](https://github.com/apify/awesome-skills/tree/main/skills) | Pre-built Scrapers & Data Feeds | 319 | – | 29.5 |
 
-- [**apify-ultimate-scraper**](https://github.com/apify/agent-skills/tree/main/skills/apify-ultimate-scraper) - Pick from 130+ curated Actors for social, search, maps and travel sites, falling back to the 30,000+ Actors in the Apify Store.<br><sub>⭐ 2.5K (+5 this week) · ⬇ 17.8K · 🔑 API key · `JSON` · `Anti-bot`</sub>
-- [**apify-actor-development**](https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development) - Build, debug and deploy Apify Actors in JavaScript, TypeScript or Python, including input and output schemas.<br><sub>⭐ 2.5K (+5 this week) · ⬇ 11.3K · 🔑 API key · `SDK`</sub>
-- [**apify-actorization**](https://github.com/apify/agent-skills/tree/main/skills/apify-actorization) - Convert existing scraper code into an Apify Actor.<br><sub>⭐ 2.5K (+5 this week) · 🔑 API key · `SDK`</sub>
-- [**apify-ecommerce, apify-lead-generation and more**](https://github.com/apify/awesome-skills/tree/main/skills) - Use-case skills (e-commerce, lead generation, audience analysis, ads intelligence) built on Apify Actors.<br><sub>⭐ 317 (+2 this week) · 🔑 API key · `JSON`</sub>
+- [**apify-ultimate-scraper**](https://github.com/apify/agent-skills/tree/main/skills/apify-ultimate-scraper) - Pick from 130+ curated Actors for social, search, maps and travel sites, falling back to the 30,000+ Actors in the Apify Store.<br><sub>⭐ 2.5K (+6 this week) · ⬇ 17.8K · 🔑 API key · `JSON` · `Anti-bot`</sub>
+- [**apify-actor-development**](https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development) - Build, debug and deploy Apify Actors in JavaScript, TypeScript or Python, including input and output schemas.<br><sub>⭐ 2.5K (+6 this week) · ⬇ 11.3K · 🔑 API key · `SDK`</sub>
+- [**apify-actorization**](https://github.com/apify/agent-skills/tree/main/skills/apify-actorization) - Convert existing scraper code into an Apify Actor.<br><sub>⭐ 2.5K (+6 this week) · 🔑 API key · `SDK`</sub>
+- [**apify-ecommerce, apify-lead-generation and more**](https://github.com/apify/awesome-skills/tree/main/skills) - Use-case skills (e-commerce, lead generation, audience analysis, ads intelligence) built on Apify Actors.<br><sub>⭐ 319 (+4 this week) · 🔑 API key · `JSON`</sub>
 
 <details><summary>Install</summary>
 
