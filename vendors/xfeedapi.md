@@ -7,9 +7,9 @@ Read-only API for public X (Twitter) data · [https://xfeedapi.com](https://xfee
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [x-timeline-search](https://github.com/xfeedapi/xfeedapi-mcp/tree/main/skills/x-timeline-search) | Platform-Specific | – | – | 0.0 |
+| [x-timeline-search](https://github.com/xfeedapi/xfeedapi-mcp/tree/main/skills/x-timeline-search) | Platform-Specific | 0 | – | 10.0 |
 
-- [**x-timeline-search**](https://github.com/xfeedapi/xfeedapi-mcp/tree/main/skills/x-timeline-search) - Search public X (Twitter) posts and read timelines and replies as JSON with post URLs, timestamps and engagement counts.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+- [**x-timeline-search**](https://github.com/xfeedapi/xfeedapi-mcp/tree/main/skills/x-timeline-search) - Search public X (Twitter) posts and read timelines and replies as JSON with post URLs, timestamps and engagement counts.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 
