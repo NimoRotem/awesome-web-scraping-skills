@@ -154,3 +154,11 @@
   name: TubeAgentKit
   site: https://getyoutubetranscript.com
   kind: YouTube transcript & data API
+- id: soldfetch
+  name: SoldFetch
+  site: https://soldfetch.com
+  kind: eBay listing data API
+- id: fetchx
+  name: FetchX
+  site: https://fetchx.ai
+  kind: Web scraping API and crawler builder
