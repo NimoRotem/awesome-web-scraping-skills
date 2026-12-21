@@ -126,6 +126,10 @@
   name: XCrawl
   site: https://github.com/xcrawl-api
   kind: Scraping & crawling API
+- id: xfeedapi
+  name: XFeedAPI
+  site: https://xfeedapi.com
+  kind: Read-only API for public X (Twitter) data
 - id: zenrows
   name: ZenRows
   site: https://www.zenrows.com
