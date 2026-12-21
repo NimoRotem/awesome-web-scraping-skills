@@ -10,6 +10,7 @@ Skills built for one platform or data source (social networks, e-commerce, SERPs
 - [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) by [TubeAgentKit](https://getyoutubetranscript.com) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>⭐ 42 · ⬇ 37 · 🔑 API key · `JSON` · `Search`</sub>
 - [**xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text**](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) by [LinkDigest](https://linkdigest.dev) - Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.<br><sub>⭐ 5 · 🔑 API key · `JSON` · `Markdown` · `Search`</sub>
 - [**x-timeline-search**](https://github.com/xfeedapi/xfeedapi-mcp/tree/main/skills/x-timeline-search) by [XFeedAPI](https://xfeedapi.com) - Search public X (Twitter) posts and read timelines and replies as JSON with post URLs, timestamps and engagement counts.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+- [**ebay-data**](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) by [SoldFetch](https://soldfetch.com) - Fetch public eBay sold and active listings, category results and item details for resale pricing research through SoldFetch MCP or REST.<br><sub>🔑 API key · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -17,6 +18,7 @@ Skills built for one platform or data source (social networks, e-commerce, SERPs
 npx skills add tubeagentkit/youtube-transcript-skills --skill youtube-transcript
 npx skills add jcaiagent7143-ui/linkdigest-mcp
 npx skills add xfeedapi/xfeedapi-mcp --skill x-timeline-search
+npx skills add ecom-crawl/soldfetch-agent-skills --skill ebay-data
 ```
 
 </details>

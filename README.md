@@ -7,7 +7,7 @@
 
 **A curated, auto-ranked list of [Agent Skills](https://agentskills.io) that teach Claude Code, Cursor, Codex and other AI agents to scrape the web.**
 
-![Skills](https://img.shields.io/badge/skills-64-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-37-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-20-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--20-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
+![Skills](https://img.shields.io/badge/skills-66-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-39-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-21-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--20-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
 
 <sub>Stats refreshed daily · Ranked by GitHub stars + installs · Curated by <a href="https://www.reddit.com/r/WebScrapingInsider/">The Web Scraping Insider</a></sub>
 
@@ -569,6 +569,20 @@ see https://decodo.com/agent-skills
 
 </details>
 
+### FetchX
+
+<sub>Web scraping API and crawler builder · [fetchx.ai](https://fetchx.ai) · [all FetchX skills](vendors/fetchx.md)</sub>
+
+- [**build-crawler**](https://github.com/karthikbala/FetchX/tree/main/plugins/fetchx-studio-direct/skills/build-crawler) - Build a web crawler from the data the user wants, choosing the cheapest reliable route and checking results against values visible on the page.<br><sub>🆓 Free · `Crawl` · `JSON`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add karthikbala/FetchX --skill build-crawler
+```
+
+</details>
+
 ### Olostep
 
 <sub>Scraping & crawling API · [www.olostep.com](https://www.olostep.com) · [all Olostep skills](vendors/olostep.md)</sub>
@@ -593,6 +607,20 @@ see https://docs.olostep.com/integrations/clawhub
 
 ```bash
 npm install -g scrapeless-scraping-browser
+```
+
+</details>
+
+### SoldFetch
+
+<sub>eBay listing data API · [soldfetch.com](https://soldfetch.com) · [all SoldFetch skills](vendors/soldfetch.md)</sub>
+
+- [**ebay-data**](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) - Fetch public eBay sold and active listings, category results and item details for resale pricing research through SoldFetch MCP or REST.<br><sub>🔑 API key · `JSON`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add ecom-crawl/soldfetch-agent-skills --skill ebay-data
 ```
 
 </details>
@@ -684,8 +712,8 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 | [web-scraping-automation](https://github.com/aAAaqwq/AGI-Super-Team/tree/main/skills/web-scraping-automation) | @aAAaqwq | ✅ |  |  |  |  |  |  |  | ✅ |
 | [scrapy-web-scraping](https://github.com/mindrally/skills/tree/main/scrapy-web-scraping) | @mindrally |  |  |  | ✅ |  |  |  |  | ✅ |
 | [xcrawl-scrape](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) | XCrawl |  |  |  | ✅ | ✅ |  |  |  |  |
-| [playwright-skill](https://github.com/lackeyjb/playwright-skill/tree/main/skills/playwright-skill) | @lackeyjb |  | ✅ | ✅ |  |  |  |  |  | ✅ |
 | [apify-actorization](https://github.com/apify/agent-skills/tree/main/skills/apify-actorization) | Apify |  |  |  |  |  |  |  |  |  |
+| [playwright-skill](https://github.com/lackeyjb/playwright-skill/tree/main/skills/playwright-skill) | @lackeyjb |  | ✅ | ✅ |  |  |  |  |  | ✅ |
 | [steel-browser](https://github.com/steel-dev/skills) | Steel |  | ✅ | ✅ |  |  |  |  |  |  |
 | [firecrawl-automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/composio-skills) | @ComposioHQ | ✅ |  |  |  |  |  |  |  |  |
 | [scrapfly-scraper](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) | Scrapfly | ✅ | ✅ |  |  |  |  | ✅ |  |  |
@@ -722,6 +750,8 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 | [@decodo/agent-skills](https://decodo.com/agent-skills) | Decodo | ✅ |  |  |  |  |  | ✅ | ✅ |  |
 | [Olostep skills](https://docs.olostep.com/integrations/clawhub) | Olostep |  | ✅ |  | ✅ |  |  |  |  |  |
 | [scrapeless-scraping-browser](https://ai.scrapeless.com/en/blog/scrapeless-ai-agent-install) | Scrapeless | ✅ |  | ✅ |  |  |  |  |  |  |
+| [ebay-data](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) | SoldFetch |  |  |  |  | ✅ |  |  |  |  |
+| [build-crawler](https://github.com/karthikbala/FetchX/tree/main/plugins/fetchx-studio-direct/skills/build-crawler) | FetchX |  |  |  | ✅ | ✅ |  |  |  | ✅ |
 
 **Anti-bot**: Handles bot detection, CAPTCHAs or WAFs such as Cloudflare · **JS**: Renders JavaScript-heavy pages · **Browser**: Drives an interactive browser session (clicks, forms, logins) · **Crawl**: Crawls multiple pages or whole sites · **JSON**: Returns structured data (JSON / schemas), not just page text · **Search**: Web or SERP search · **Proxies**: Configures or rotates proxies · **Markdown**: Returns LLM-ready markdown · **OSS**: Free and open source; no paid account required
 
@@ -734,10 +764,10 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 - [🕸️ Crawling, Search & Extraction](categories/crawling-search.md) (9) - Crawl whole sites, search the web and turn pages into clean markdown or JSON.
 - [🔀 Proxies](categories/proxies.md) (1) - Configure proxy pools, geo-targeting and rotation correctly.
 - [📦 Pre-built Scrapers & Data Feeds](categories/pre-built-scrapers.md) (6) - Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…).
-- [🛠️ Scraper Building & SDKs](categories/scraper-building.md) (4) - Skills that help the agent write, deploy and maintain scraper code.
+- [🛠️ Scraper Building & SDKs](categories/scraper-building.md) (5) - Skills that help the agent write, deploy and maintain scraper code.
 - [🧩 Open-Source Libraries](categories/open-source.md) (4) - Skills for free, self-hosted scraping libraries. No API key needed.
 - [📚 General Scraping Guides](categories/guides.md) (6) - Community skills that teach scraping techniques and best practices.
-- [🎯 Platform-Specific](categories/platform-specific.md) (6) - Skills built for one platform or data source (social networks, e-commerce, SERPs).
+- [🎯 Platform-Specific](categories/platform-specific.md) (7) - Skills built for one platform or data source (social networks, e-commerce, SERPs).
 
 ## Related lists and directories
 
